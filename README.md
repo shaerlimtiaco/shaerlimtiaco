@@ -19,6 +19,8 @@ A connected series where each project reuses the last one's data and methods.
 
 | Project | What I found | Tools |
 |---|---|---|
+| [Washington Highways by Milepost (LRS)](https://github.com/shaerlimtiaco/wa-highway-lrs) | Placed 351 of 360 fish passage barriers on WSDOT mileposts; QC flagged 15 records and 7 milepost breaks; 75 barriers sit under roads carrying 100,000+ vehicles a day | ArcGIS Pro, ArcPy, linear referencing, dynamic segmentation |
+| [Puget Sound Bathymetry](https://github.com/shaerlimtiaco/puget-sound-bathymetry) | Traced every pixel of NOAA's BlueTopo to its source survey; about 12% of the seafloor studied rests on 1930s surveys | Python, rasterio, NOAA BlueTopo |
 | [Data Center Site Screening](https://github.com/shaerlimtiaco/data-center-site-screening) | Scored 3,298 areas in central Washington on power, fiber and flood risk; Quincy ranked first at 99.6 | Python, OSMnx, H3, Tableau, Google Sheets |
 | [Fish Passage Barriers](https://github.com/shaerlimtiaco/fish-passage) · [Dashboard](https://www.arcgis.com/apps/dashboards/105ff450d7454e05908d9d14a31361b2) · [StoryMap](https://storymaps.arcgis.com/stories/2feb9e1e20d84153825c8d5910063e41) | Ranked 363 salmon-blocking culverts under state highways; located them on WSDOT's route system with 99.4% agreement | Python, ArcGIS Pro, ArcPy, linear referencing, ArcGIS Online |
 | [Puget Sound Hazards Web Map](https://shaerlimtiaco.github.io/puget-sound-web-map) | Live map of flood exposure, earthquakes and culverts for 14 cities that updates itself daily | Leaflet, JavaScript, GitHub Actions |
@@ -28,8 +30,8 @@ A connected series where each project reuses the last one's data and methods.
 
 ## What I work with
 
-**GIS:** ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS StoryMaps, QGIS, ArcPy, ModelBuilder, PostGIS, linear referencing, network analysis
-**Data and code:** Python (GeoPandas, pandas, Shapely, NetworkX), SQL, PostgreSQL, Census API, ArcGIS REST, JavaScript (Leaflet), Git, GitHub Actions
+**GIS:** ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS StoryMaps, QGIS, ArcPy, ModelBuilder, PostGIS, linear referencing and dynamic segmentation, network analysis, raster analysis
+**Data and code:** Python (GeoPandas, pandas, Shapely, NetworkX, rasterio), SQL, PostgreSQL, Census API, ArcGIS REST, JavaScript (Leaflet), Git, GitHub Actions
 **Reporting:** Tableau, Amazon QuickSight, Google Sheets, Google Slides
 
 📫 Open to GIS roles in Seattle–Tacoma or remote: limtiacoshae@gmail.com
