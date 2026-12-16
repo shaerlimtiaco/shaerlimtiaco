@@ -19,6 +19,7 @@ A connected series where each project reuses the last one's data and methods.
 
 | Project | What I found | Tools |
 |---|---|---|
+| [Earthquakes Near South Sound Cities (dbt + BigQuery)](https://github.com/shaerlimtiaco/wa-hazards-dbt) | 5 earthquakes came within 10 miles of 14 cities in 30 days; every load reconciles to the USGS feed count and 11 dbt tests pass | BigQuery, dbt, dbt semantic layer (MetricFlow), SQL, Python |
 | [Washington Highways by Milepost (LRS)](https://github.com/shaerlimtiaco/wa-highway-lrs) | Placed 351 of 360 fish passage barriers on WSDOT mileposts; QC flagged 15 records and 7 milepost breaks; 75 barriers sit under roads carrying 100,000+ vehicles a day | ArcGIS Pro, ArcPy, linear referencing, dynamic segmentation |
 | [Puget Sound Bathymetry](https://github.com/shaerlimtiaco/puget-sound-bathymetry) | Traced every pixel of NOAA's BlueTopo to its source survey; about 12% of the seafloor studied rests on 1930s surveys | Python, rasterio, NOAA BlueTopo |
 | [Data Center Site Screening](https://github.com/shaerlimtiaco/data-center-site-screening) | Scored 3,298 areas in central Washington on power, fiber and flood risk; Quincy ranked first at 99.6 | Python, OSMnx, H3, Tableau, Google Sheets |
@@ -31,7 +32,7 @@ A connected series where each project reuses the last one's data and methods.
 ## What I work with
 
 **GIS:** ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS StoryMaps, QGIS, ArcPy, ModelBuilder, PostGIS, linear referencing and dynamic segmentation, network analysis, raster analysis
-**Data and code:** Python (GeoPandas, pandas, Shapely, NetworkX, rasterio), SQL, PostgreSQL, Census API, ArcGIS REST, JavaScript (Leaflet), Git, GitHub Actions
+**Data and code:** Python (GeoPandas, pandas, Shapely, NetworkX, rasterio), SQL, PostgreSQL, BigQuery, dbt, Census API, ArcGIS REST, JavaScript (Leaflet), Git, GitHub Actions
 **Reporting:** Tableau, Amazon QuickSight, Google Sheets, Google Slides
 
 📫 Open to GIS roles in Seattle–Tacoma or remote: limtiacoshae@gmail.com
